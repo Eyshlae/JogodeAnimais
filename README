@@ -1,0 +1,28 @@
+========================================================================
+             README - CRYPTOCRITTERS: BATALHA & CUIDADO
+========================================================================
+
+DESCRICAO DO JOGO:
+É um simulador onde o jogador vai escolher uma criatura(fera ou ave),
+onde deve alimentar e gerenciar o humor do seu animal. A nimais felizes(>75%) tem mais força para ir ao combate,
+e os tristes podem até se recusar a entrar na arena.
+
+COMO EXECUTAR:
+1. Abra o terminal na pasta raiz do projeto.
+2. Compile o código: javac -d bin src/jogo/**/*.java
+3. Execute: java -cp bin br.unicentro.critters.main.Principal
+
+CONCEITOS DE POO APLICADOS:
+- encapsulamento: atributos privados e métodos getters/setters controlados na classe Animal
+- heranca: as classes fera e ave herdam diretamente da classe abstrata Animal
+- classe Abstrata: animal serve como molde e não pode ser instanciada diretamente
+- polimorfismo: a cálculo do dano se baseia no humor dinâmico e o método emitirSom() varia por espécie
+- interface: a interface ActionCombate dita o comportamento de batalha
+- tratamento de Excecoes: foram implementadas as exceções AnimalTristeException (checada) e AlimentoInvalidoException (não-checada).
+- estruturas de Dados: uso de ArrayList para gerenciar o pet e HashMap para organizar a despensa de alimentos
+- arquivos: o jogo exporta o save do pet em formato .txt e lê o arquivo 'cheat.txt' para o easter egg
+
+DETALHAMENTO DO ITEM CRIATIVO (FUNCIONALIDADE EXTRA):
+foi criada a funcionalidade de que se o usuário criar um arquivo chamado 'cheat.txt'
+contendo a palavra 'FELICIDADE' na raiz do jogo, o sistema fará a leitura dinâmica desse input externo
+e aplicará instantaneamente 100% de humor/felicidade ao animal ativo, funcionando como um segredo de sorte.
