@@ -20,7 +20,7 @@ public class Principal {
         GerenciadorJogo jogo = new GerenciadorJogo();
 
         System.out.println("--------------------------------------------------");
-        System.out.println("   BEM-VINDO AO CRYPTOCRITTERS: BATALHA & CUIDADO    ");
+        System.out.println("   BEM-VINDO AO CYRPTOCRIATURAS: BATALHA & CUIDADO    ");
         System.out.println("--------------------------------------------------");
 
         String tipo = "";
